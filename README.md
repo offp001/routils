@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-  <strong>Contact:</strong> <a href="mailto:offp01@proton.me">offp01@proton.me</a>
+  <strong>Contact:</strong> <a href="mailto:offp0001@proton.me">offp0001@proton.me</a>
 </p>
 
 ---
@@ -328,7 +328,7 @@ Found a bug or have a feature request?
 
 Feel free to contact me by email.
 
-**Email:** [offp01@proton.me](mailto:offp01@proton.me)
+**Email:** [offp0001@proton.me](mailto:offp0001@proton.me)
 
 <p align="center">
   <a href="https://discord.com/invite/849VtrYhm2"><img src="https://github.com/user-attachments/assets/26837ba0-f091-4855-b310-62efc29d3666" alt="RoUtils Discord Server"></a>
